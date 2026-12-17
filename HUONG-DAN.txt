@@ -1,0 +1,58 @@
+KIỂM TRA ĐỘ ẨM GỖ TRÊN CHUYỀN (BM-02) - BẢN WEB ĐỘC LẬP
+===================================================
+
+Gói này gồm:
+  index.html            Ứng dụng (đã gồm sẵn mẫu Excel BM-02 và thư viện xuất Excel)
+  sw.js                 Cho phép mở app khi mất mạng
+  manifest.webmanifest  Tên và biểu tượng khi thêm vào màn hình chính
+  icon-180.png, icon-512.png   Biểu tượng app
+
+Giữ nguyên 5 file này trong cùng một thư mục.
+
+
+1. ĐƯA LÊN MẠNG (làm 1 lần)
+---------------------------
+iPhone chỉ cho "Thêm vào MH chính" và chạy offline khi app nằm trên một địa chỉ https.
+Chọn một trong hai cách:
+
+  a) Máy chủ web nội bộ của công ty: nhờ IT chép cả thư mục lên, ví dụ
+     https://intranet.woodsland.../do-am-bm02/
+
+  b) GitHub Pages (miễn phí):
+     - Tạo tài khoản github.com, tạo repository mới (ví dụ: do-am-bm02).
+     - Bấm "Add file" > "Upload files", kéo 5 file vào, bấm "Commit changes".
+     - Vào Settings > Pages, mục Branch chọn "main" rồi Save.
+     - Sau 1-2 phút có địa chỉ dạng https://<tên-tài-khoản>.github.io/do-am-bm02/
+
+  Lưu ý: không mở trực tiếp file index.html trong ứng dụng Tệp trên iPhone,
+  cách đó không lưu được phiếu và không chạy offline.
+
+
+2. CÀI LÊN IPHONE
+-----------------
+  - Mở địa chỉ ở bước 1 bằng Safari.
+  - Bấm nút Chia sẻ (ô vuông có mũi tên) > "Thêm vào MH chính" > Thêm.
+  - Trên màn hình chính có biểu tượng "Độ ẩm BM-02". Mở 1 lần khi có mạng,
+    sau đó dùng được cả khi mất mạng ở xưởng.
+  - Android: mở bằng Chrome > menu ⋮ > "Thêm vào màn hình chính".
+
+
+3. XUẤT VÀ CHIA SẺ FILE
+-----------------------
+  - Xuất Excel / Excel tất cả / CSV tất cả: trên iPhone sẽ mở bảng chia sẻ của iOS,
+    chọn Zalo, Mail, Teams hoặc "Lưu vào Tệp".
+  - Trên máy tính, file tải về thư mục Downloads.
+
+
+4. DỮ LIỆU LƯU Ở ĐÂU
+--------------------
+  - Phiếu lưu ngay trên điện thoại đang dùng, không gửi lên đâu cả.
+  - Mỗi máy có danh sách phiếu riêng, không tự đồng bộ giữa các máy.
+  - Xóa dữ liệu Safari hoặc xóa app khỏi màn hình chính sẽ mất phiếu đã lưu.
+    Nên bấm "Excel tất cả" định kỳ (ví dụ cuối tuần) để giữ bản lưu.
+
+
+5. CẬP NHẬT PHIÊN BẢN MỚI
+-------------------------
+  - Chép đè các file mới lên cùng địa chỉ. Mở app khi có mạng là app tự cập nhật,
+    phiếu đã lưu vẫn giữ nguyên.
